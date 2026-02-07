@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" integrity="sha384-BmbxuPwQa2lc/FVzBcNJ7UAyJxM6wuqIj61tLrc4wSX0szH/Ev+nYRRuWlolflfl" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.0/font/bootstrap-icons.css">
+    </head>
+    <body>
+
+        <main id="main" class="my-2" style="min-width: 450px;">
+            <div class="container my-2">
+                <div class="mb-3">
+                    <div class="form-group d-flex mt-3">
+                        <textarea id="paste-input" name="contents" type="text" class="form-control"
+                                  placeholder="Enter new paste" maxlength="100000" rows="2" required></textarea>
+                        <button id="paste-btn" class="btn btn-primary ms-2" type="submit">Save</button>
+                    </div>
+                </div>
+                <div class="border rounded bg-dark text-light">
+                    <div class="form-group d-flex justify-content-between">
+                        <div class="align-self-start text-break m-3">
+                            <p id="clipboard-contents" style="white-space: pre-wrap;">Syncing...</p>
+                        </div>
+                        <div class="align-self-start text-center m-2">
+                            <a id="copy-btn" class="btn btn-secondary" data-clipboard-target="#clipboard-contents">
+                                <i id="copy-icon" class="bi bi-clipboard"></i>
+                            </a>
+                            <br>
+                            <a id="refresh-btn" class="btn btn-secondary mt-2">
+                                <i id="refresh-icon" class="bi bi-arrow-repeat"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <script src="/packages/clipboard.js"></script>
+        <script src="/scripts/popup.js"></script>
+    </body>
+</html>
